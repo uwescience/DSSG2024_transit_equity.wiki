@@ -26,10 +26,10 @@ Network Analysis: Networkx and pyvis for network analyses and visualization.
 
 ## Data access
 We have a tutorial on how to access the database at the following Github repository. 
-Ask the DSSG team or Dr. Ryan Avery for access to these repositories 
+Please consult the DSSG team or Dr. Ryan Avery for access to these repositories 
 [Setup Transit Equity](https://github.com/uwescience/DSSG2024_setup_transit_equity)
 
-Details for the database schema is given in the following repository. Dr. Ryan Avery for access.
+Details for the database schema is given in the following repository. Please consult Dr. Ryan Avery for access to these repositories .
 [Orca Analysis SQL](https://github.com/tracuw/orcanalysis-sql)
 
 ## Future tasks and questions
@@ -42,5 +42,5 @@ Details for the database schema is given in the following repository. Dr. Ryan A
 * Network – explore additional relevant network metrics to refine question of how networks differ
 
 ## Final Notes
-USE THE NOTION WORKSPACE
-https://www.notion.so/UW-DSSG-Transit-Equity-cc6c24efa70648df89d1bd92150a71ff
+A lot of important information is provided in the Notion [Notion Workspace](https://www.notion.so/UW-DSSG-Transit-Equity-cc6c24efa70648df89d1bd92150a71ff):
+Please consult the DSSG team for access to these repositories 
