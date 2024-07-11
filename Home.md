@@ -42,5 +42,5 @@ Details for the database schema is given in the following repository. Please con
 * Network – explore additional relevant network metrics to refine question of how networks differ
 
 ## Final Notes
-A lot of important information is provided in the Notion [Notion Workspace](https://www.notion.so/UW-DSSG-Transit-Equity-cc6c24efa70648df89d1bd92150a71ff):
+A lot of important information is provided in the [Notion Workspace](https://www.notion.so/UW-DSSG-Transit-Equity-cc6c24efa70648df89d1bd92150a71ff):
 Please consult the DSSG team for access to these repositories 
