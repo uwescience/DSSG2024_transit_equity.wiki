@@ -1,7 +1,11 @@
 # Welcome to the DSSG2024_transit_equity wiki!
 
 ## Project description
-We are using ORCA (one regional card for all) fare card data from the Puget Sound region’s 7 transit organizations. Our goal is to reveal insights about transit use for low-income riders and other disadvantaged groups and identify areas for improvement. More specifically, our research questions are 1) Are there bus shelters at transfer hot spot locations for low income riders? 2) Is service for low income riders as good as for other demographics? 3) How do transit networks differ between card demographics? 4) What are the different types of users based on transit behaviors? Our data exists in a postgres database housed on a server at the UW TRAC office and Ryan Avery can give you access as a user. 
+We are using ORCA (one regional card for all) fare card data from the Puget Sound region’s 7 transit organizations. Our goal is to reveal insights about transit use for low-income riders and other disadvantaged groups and identify areas for improvement. More specifically, our research questions are 
+1. Are there bus shelters at transfer hot spot locations for low income riders? 
+2. Is service for low income riders as good as for other demographics? 
+3. How do transit networks differ between card demographics? 
+4. What are the different types of users based on transit behaviors? Our data exists in a postgres database housed on a server at the UW TRAC office and Ryan Avery can give you access as a user. 
 
 ## Code
 Our Python code is in the following repositories:
