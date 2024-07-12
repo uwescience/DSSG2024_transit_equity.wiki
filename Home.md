@@ -33,7 +33,6 @@ Details for the database schema is given in the following repository. Please con
 [Orca Analysis SQL](https://github.com/tracuw/orcanalysis-sql)
 
 ## Tasks and questions
-* How do we identify people’s home and work census block groups (on the blockgraoup level)?
 * How are we serving the disabled communities? (Can we get paratransit data)?
 * How can we scale up analyses so that we are able to use the full dataset?
 * How can transit and land use be better integrated?
