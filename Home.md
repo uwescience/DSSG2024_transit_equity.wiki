@@ -32,13 +32,13 @@ Please consult the DSSG team or Dr. Ryan Avery for access to these repositories
 Details for the database schema is given in the following repository. Please consult Dr. Ryan Avery for access to these repositories .
 [Orca Analysis SQL](https://github.com/tracuw/orcanalysis-sql)
 
-## Future tasks and questions
-* How do we identify people’s home and work location (on the blockgraoup level)?
+## Tasks and questions
+* How do we identify people’s home and work census block groups (on the blockgraoup level)?
 * How are we serving the disabled communities? (Can we get paratransit data)?
 * How can we scale up analyses so that we are able to use the full dataset?
 * How can transit and land use be better integrated?
 * How can we improve the per-transaction census block prediction algorithm by Dr. Ryan Avery?
-* How can we extend the algorithm for per-user census block prediction algorithm.
+    * How can we extend the algorithm for per-user census block prediction algorithm.
 * Network – explore additional relevant network metrics to refine question of how networks differ
 
 ## Final Notes
